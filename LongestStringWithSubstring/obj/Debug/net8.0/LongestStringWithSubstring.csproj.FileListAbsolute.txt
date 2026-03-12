@@ -1,0 +1,14 @@
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.AssemblyInfoInputs.cache
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.AssemblyInfo.cs
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.csproj.CoreCompileInputs.cache
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\bin\Debug\net8.0\LongestStringWithSubstring.exe
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\bin\Debug\net8.0\LongestStringWithSubstring.deps.json
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\bin\Debug\net8.0\LongestStringWithSubstring.runtimeconfig.json
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\bin\Debug\net8.0\LongestStringWithSubstring.dll
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\bin\Debug\net8.0\LongestStringWithSubstring.pdb
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.dll
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\refint\LongestStringWithSubstring.dll
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.pdb
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\LongestStringWithSubstring.genruntimeconfig.cache
+C:\Users\Eduar\source\repos\LongestStringWithSubstring\LongestStringWithSubstring\obj\Debug\net8.0\ref\LongestStringWithSubstring.dll
